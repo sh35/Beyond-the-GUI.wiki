@@ -1,10 +1,10 @@
-## E.E. Ford Leadership Grant
-## 2017-2018
-## Final Report
+E.E. Ford Leadership Grant
+2017-2018
+Final Report
 
-** Siffat Hingorani (University School of Nashville) & Dr. Julie Johnson (Vanderbilt University)**
+Siffat Hingorani (University School of Nashville) & Dr. Julie Johnson (Vanderbilt University)
 
-### Title:  Computer Science:  Exploring Interfaces Beyond the GUI (Graphical User Interface) 
+**Title:  Computer Science:  Exploring Interfaces Beyond the GUI (Graphical User Interface) **
 
 In the 1980s, the graphical user interface was one of the greatest advents in the field of Computer Science.  However, it still required humans to learn a computer’s language.  Thirty years later, with the advent of voice interfaces, computers are finally learning to speak ours.  
 
