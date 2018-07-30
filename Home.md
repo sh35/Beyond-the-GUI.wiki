@@ -1,10 +1,10 @@
-E.E. Ford Leadership Grant
-2017-2018
-Final Report
+## E.E. Ford Leadership Grant
+## 2017-2018
+## Final Report
 
-Siffat Hingorani (University School of Nashville) & Dr. Julie Johnson (Vanderbilt University)
+** Siffat Hingorani (University School of Nashville) & Dr. Julie Johnson (Vanderbilt University)**
 
-Title:  Computer Science:  Exploring Interfaces Beyond the GUI (Graphical User Interface) 
+### Title:  Computer Science:  Exploring Interfaces Beyond the GUI (Graphical User Interface) 
 
 In the 1980s, the graphical user interface was one of the greatest advents in the field of Computer Science.  However, it still required humans to learn a computer’s language.  Thirty years later, with the advent of voice interfaces, computers are finally learning to speak ours.  
 
@@ -12,7 +12,7 @@ Our E.E. Ford project was born out of a desire to develop a semester-long high s
 
 In our E.E. Ford project, we produced a package of teaching materials that can be adapted to any high school Computer Science classroom and/or to any other voice-operated assistant service, like Google Home.  We made these resources freely available to all educators through a GitHub repository titled “Beyond-the-GUI”.  
 
-The 12-week course surveys topics including Designing for Voice vs. Graphical Interfaces, Designing Sample Dialogs, Alexa’s Component Architecture, Tools for Software Engineering, Error Handling & Debugging Strategies, Application Programming Interfaces (APIs), Sessions, User Testing, and Building Skills from Scratch.  The programming language of choice is Java -- ideally a course prerequisite.  For students with prior programming experience in other object-oriented languages, the course spends the first few weeks reviewing / learning Java.
+The 14-week course surveys topics including Designing for Voice vs. Graphical Interfaces, Designing Sample Dialogs, Alexa’s Component Architecture, Tools for Software Engineering, Error Handling & Debugging Strategies, Application Programming Interfaces (APIs), Sessions, User Testing, and Building Skills from Scratch.  The programming language of choice is Java -- ideally a course prerequisite.  For students with prior programming experience in other object-oriented languages, the course spends the first few weeks reviewing / learning Java.
 
 The teaching materials posted on GitHub include detailed lesson plans, handouts, labs, pair programming assignments, project specifications, and specific readings.  Additionally, educators can find a map of the semester-long course (under Projects), outlined by week and delineated by lesson, with a link to each lesson plan and a list of assignments.  For the convenience of educators, both .pdf and editable .docx file versions of each document have been included.
 
