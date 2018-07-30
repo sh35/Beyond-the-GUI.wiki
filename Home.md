@@ -1,3 +1,23 @@
-Welcome to the Beyond-the-GUI wiki!
+E.E. Ford Leadership Grant
+2017-2018
+Final Report
 
-This is where I outline the entire project.
+Siffat Hingorani (University School of Nashville) & Dr. Julie Johnson (Vanderbilt University)
+
+Title:  Computer Science:  Exploring Interfaces Beyond the GUI (Graphical User Interface) 
+
+In the 1980s, the graphical user interface was one of the greatest advents in the field of Computer Science.  However, it still required humans to learn a computer’s language.  Thirty years later, with the advent of voice interfaces, computers are finally learning to speak ours.  
+
+Our E.E. Ford project was born out of a desire to develop a semester-long high school project-based course that engages students interested in software engineering in thinking and learning about the newest paradigm in user interfaces: voice.  A major challenge for software engineers today is designing clear, intuitive, and natural interfaces.  Students in this course spend time designing and building applications, or Skills, for Alexa – a voice-operated assistant service developed by Amazon.  The instructional lens leverages the course instructor’s experience working in the software industry, and exposes students to the software development life cycle, from design to deployment.  An adjunct goal of the course is to equip students with tools that enable them to collaborate with each other during the design and development process.
+
+In our E.E. Ford project, we produced a package of teaching materials that can be adapted to any high school Computer Science classroom and/or to any other voice-operated assistant service, like Google Home.  We made these resources freely available to all educators through a GitHub repository titled “Beyond-the-GUI”.  
+
+The 12-week course surveys topics including Designing for Voice vs. Graphical Interfaces, Designing Sample Dialogs, Alexa’s Component Architecture, Tools for Software Engineering, Error Handling & Debugging Strategies, Application Programming Interfaces (APIs), Sessions, User Testing, and Building Skills from Scratch.  The programming language of choice is Java -- ideally a course prerequisite.  For students with prior programming experience in other object-oriented languages, the course spends the first few weeks reviewing / learning Java.
+
+The teaching materials posted on GitHub include detailed lesson plans, handouts, labs, pair programming assignments, project specifications, and specific readings.  Additionally, educators can find a map of the semester-long course (under Projects), outlined by week and delineated by lesson, with a link to each lesson plan and a list of assignments.  For the convenience of educators, both .pdf and editable .docx file versions of each document have been included.
+
+This course prioritizes the development of 21st century skills including problem solving, critical thinking, reasoning, creativity, time management, working together, and strong communication.  The medium for developing these skills is project-based learning, where students work together to design and build Alexa Skills to solve real-life problems.  The course materials consist of four pair programming assignments, which student pairs work on together during class (under the instructor’s supervision), eight lab assignments, which students work on individually outside of class, and three projects, which are a combination of individual and group-based efforts.  This structure not only holds students accountable to themselves and their course instructor, but also to their peers.
+
+During the fall of 2017, this course was taught through the Malone Schools Online Network.  Students from various schools across the United States enrolled, and connected over BlueJeans video conference for 1-hour classes twice each week.  Additionally, students spent 6-8 hours per week learning outside of class.  Learning activities and materials were thus optimized for this part synchronous, part asynchronous course structure.
+
+We are immensely grateful to the E.E. Ford Foundation and the University School of Nashville for granting us the opportunity and the resources required to pursue this initiative.  We greatly enjoyed the process of learning a new technology, drafting a course map, detailing lesson plans, and ultimately teaching the course in entirety.  While we have now completed the final product within the scope of the E.E. Ford grant, we look forward to receiving feedback from teachers keen to implement this curriculum in their schools, and supporting them in their practice.
